@@ -1,4 +1,4 @@
-name: Build SmartCleaner exe.
+name: Build SmartCleaner exe
 
 on:
   workflow_dispatch:
