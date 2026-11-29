@@ -1,4 +1,4 @@
-name: Build SmartCleaner exe
+name: .github/workflows/build-exe.yml
 
 on:
   workflow_dispatch:
